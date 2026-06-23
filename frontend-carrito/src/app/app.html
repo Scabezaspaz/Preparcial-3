@@ -1,0 +1,45 @@
+<div style="max-width: 500px; margin: 50px auto; font-family: Arial;">
+  <h2>Carrito de Compras - TiendaUV</h2>
+
+  <div style="margin-bottom: 15px;">
+    <label>Nombre del producto:</label><br>
+    <input
+      data-testid="input-nombre-producto"
+      [(ngModel)]="nombre"
+      type="text"
+      style="width: 100%; padding: 8px;"
+    />
+  </div>
+
+  <div style="margin-bottom: 15px;">
+    <label>Precio:</label><br>
+    <input
+      data-testid="input-precio-producto"
+      [(ngModel)]="precio"
+      type="number"
+      style="width: 100%; padding: 8px;"
+    />
+  </div>
+
+  <div style="margin-bottom: 15px;">
+    <label>Cantidad:</label><br>
+    <input
+      data-testid="input-cantidad-producto"
+      [(ngModel)]="cantidad"
+      type="number"
+      style="width: 100%; padding: 8px;"
+    />
+  </div>
+
+  <button
+    data-testid="btn-agregar-producto"
+    (click)="agregarProducto()"
+    style="padding: 10px 20px; background: #007bff; color: white; border: none; cursor: pointer;"
+  >
+    Agregar Producto
+  </button>
+
+  <h3 style="margin-top: 30px;">
+    Total: $<span data-testid="total-carrito">{{ formatearTotal() }}</span>
+  </h3>
+</div>
